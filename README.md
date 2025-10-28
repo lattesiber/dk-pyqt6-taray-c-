@@ -1,0 +1,1 @@
+# dk-pyqt6-taray-c-
