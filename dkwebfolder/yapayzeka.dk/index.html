@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Soru-Cevap + Hesap Makinesi</title>
+  <style>
+    body {
+      font-family: Inter, Segoe UI, Roboto, Arial, sans-serif;
+      background: #0f172a;
+      color: #e6eef8;
+      margin: 0;
+      padding: 28px;
+      display: flex;
+      justify-content: center;
+    }
+    .card {
+      width: 800px;
+      max-width: 100%;
+      background: linear-gradient(180deg, #071028, #071426);
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 6px 30px rgba(2,6,23,.6);
+    }
+    h1 { margin: 0 0 8px; }
+    .row { display: flex; gap: 12px; }
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,.06);
+      background: rgba(255,255,255,.02);
+      color: inherit;
+    }
+    button {
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 0;
+      background: #0ea5a5;
+      color: #022;
+      cursor: pointer;
+    }
+    .output {
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 8px;
+      background: rgba(255,255,255,.02);
+      min-height: 56px;
+    }
+    .qa-list {
+      margin-top: 12px;
+      max-height: 200px;
+      overflow: auto;
+      padding: 8px;
+      border-radius: 8px;
+      background: rgba(255,255,255,.01);
+    }
+    .qa-item {
+      padding: 6px 8px;
+      border-radius: 6px;
+      margin-bottom: 6px;
+      background: rgba(255,255,255,.02);
+      cursor: pointer;
+    }
+    .qa-item:hover { background: rgba(255,255,255,.08); }
+    .small { font-size: 13px; color: #9fb0d9; }
+    .footer {
+      margin-top: 12px;
+      font-size: 12px;
+      color: #9fb0d9;
+      text-align: center;
+      line-height: 1.5;
+    }
+    .warning {
+      margin-top: 16px;
+      font-size: 12px;
+      padding: 10px;
+      border-radius: 8px;
+      background: rgba(255, 215, 0, 0.1);
+      border: 1px solid rgba(255, 215, 0, 0.3);
+      color: #ffd700;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>AI Soru-Cevap & Hesap Makinesi</h1>
+    <p class="small">Soru yaz veya matematiksel ifade gir. Tanışma ya da selam verdiğinde de cevap alabilirsin.</p>
+
+    <div class="row">
+      <input id="inputQuery" type="text" placeholder="Ör: Merhaba, Nasılsın? veya 12*3+5" />
+      <button id="askBtn">Sor / Hesapla</button>
+    </div>
+
+    <div id="output" class="output">Cevap burada görünecek...</div>
+
+    <div class="small" style="margin-top:12px;">Hazır sorular (tıklayarak doldur):</div>
+    <div id="qaList" class="qa-list"></div>
+
+    <div class="warning">
+      ⚠️ Bu yapay zekâ modeli herhangi bir AI veya makine öğrenimi sistemi kullanmıyordur.<br>
+      Tüm cevaplar yalnızca <strong>JavaScript</strong> ile önceden tanımlanmıştır.
+    </div>
+
+    <div class="footer">
+      Not: Matematiksel ifadeler yalnızca rakam, boşluk ve +-*/() . karakterlerini içermelidir.
+    </div>
+  </div>
+
+  <noscript>
+    <style>
+      body {
+        background: red;
+        color: white;
+        font-family: Arial, sans-serif;
+        text-align: center;
+        padding: 100px 20px;
+      }
+      h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+      }
+      p {
+        font-size: 18px;
+      }
+    </style>
+    <h1>JavaScript'siz AI Olmazzzzzzzzzzzzzzzzzz</h1>
+    <p>Lütfen tarayıcınızda JavaScript'i açın çünkü bu AI JavaScript kullanmakta</p>
+  </noscript>
+
+  <script src="app.js"></script>
+</body>
+</html>

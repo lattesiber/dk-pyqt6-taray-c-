@@ -1,0 +1,2 @@
+bu web siteye gidin ve python'u kurulumunu indirin kurulumu açın ve add to PATH'ı tikleyin ve yükleyin
+yüklendikten sonra cmd'yi aça ve bu komudu yaz:pip install pyqt6
